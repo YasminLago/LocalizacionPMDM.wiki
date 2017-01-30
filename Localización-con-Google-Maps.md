@@ -4,6 +4,6 @@
 
 * La creación de la zona delimitada la hice usando la clase CircleOptions en el método crearZonaDelimitada(). 
 
-* Por último, creo una ActionBar y un AlertDialog con las instrucciones del juego. El AlertDialog muestra al ejecutar la aplicación. (También se accede a él a través del la barra de herramientas).
+* Por último, creo una ActionBar y un AlertDialog con las instrucciones del juego. El AlertDialog se muestra al ejecutar la aplicación. (También se accede a él a través del la barra de herramientas).
 
 
